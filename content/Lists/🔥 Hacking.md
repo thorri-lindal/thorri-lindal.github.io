@@ -864,6 +864,7 @@ A collection of tools, frameworks, and learning resources for Open Source Intell
 - **[SocialScan](https://github.com/iojw/socialscan)** – Check for username availability across platforms.  
 - **[GHunt](https://github.com/mxrch/GHunt)** – Investigate Google accounts based on email addresses.  
 - **[Maigret](https://github.com/soxoj/maigret)** – Find information on people using just a username.  
+- **[UserSearch](https://usersearch.com/)** – Manual username, email and phone research with public and premium data in one platform. Some username searches need no account; full access requires an account, and premium data is paid.
 - **[Holehe](https://github.com/megadose/holehe)** – Discover registered accounts using an email address.  
 - **[Twint](https://github.com/twintproject/twint)** – Advanced Twitter OSINT tool for gathering tweets and user data.  
 
